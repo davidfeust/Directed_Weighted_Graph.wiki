@@ -1,5 +1,5 @@
 # overview on the game in our code
-#### so the game itself is an automated game, in the game you can choose scenario 
+#### the "game" itself is an automated game, in the game you can choose scenario 
 #### and the server will upload your grade to his database 
 #### each scenario contains a directed weighted graph 
 #### in the beginning of each scenario the server choose how many agents will participate in the game, 
