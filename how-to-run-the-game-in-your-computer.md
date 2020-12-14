@@ -31,7 +31,7 @@
 ## now you can run the game by starting the from the main that can be found in  src folder -> game -> Ex2
 ![e](https://user-images.githubusercontent.com/73063199/102080831-d09c3480-3e17-11eb-84ee-7d6e85852022.png)
 
-## now for making a jar file (with him you could run the program throw the operation system without using the ide)
+# now for making a jar file (with him you could run the program throw the operation system without using the ide)
 ## go to file -> project structure 
 ![Screenshot 2020-12-14 132706](https://user-images.githubusercontent.com/73063199/102079237-f70ca080-3e14-11eb-8b60-4af6eb3f7f3a.png)
 
