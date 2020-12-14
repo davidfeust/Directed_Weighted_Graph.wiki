@@ -26,9 +26,10 @@
 ![m](https://user-images.githubusercontent.com/73063199/102078418-93ce3e80-3e13-11eb-9f92-9436acb88b71.png)
 
 ![Screenshot 2020-12-14 132706](https://user-images.githubusercontent.com/73063199/102077472-08a07900-3e12-11eb-8c14-843773c5b5a2.png)
+![Screenshot 2020-12-14 133204](https://user-images.githubusercontent.com/73063199/102077476-0b02d300-3e12-11eb-8c85-7cd6019717f1.png)
 
 ## now you can run the game by starting the from the main that can be found in  src folder -> game -> Ex2
-![Screenshot 2020-12-14 133204](https://user-images.githubusercontent.com/73063199/102077476-0b02d300-3e12-11eb-8c85-7cd6019717f1.png)
+![e](https://user-images.githubusercontent.com/73063199/102080831-d09c3480-3e17-11eb-84ee-7d6e85852022.png)
 
 ## now for making a jar file (with him you could run the program throw the operation system without using the ide)
 ## go to file -> project structure 
@@ -36,7 +37,6 @@
 
 ## project structure -> Artifacts
 ![Screenshot 2020-12-14 140358](https://user-images.githubusercontent.com/73063199/102079365-3e932c80-3e15-11eb-8223-27b4f0ee10a9.png)
-
 
 ![Screenshot 2020-12-14 140647](https://user-images.githubusercontent.com/73063199/102079577-a6497780-3e15-11eb-9459-7283361e1d0e.png)
 
