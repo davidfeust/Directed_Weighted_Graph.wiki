@@ -23,3 +23,13 @@ Our project is made up of several parts:
     - GameViwePlus
     - Panel
 
+## Game strategy
+Our game strategy, managed in the Algo and Runner class is as follows:
+1. *Start:*
+At the beginning of the game an algorithm will check all the given fruits, and will choose to place the agents next to the fruits with the highest values. If there are more fruit then agents, the algorithm will scatter the agents at distances from each other so that the agents go in different directions.
+2. *Creating a path:*
+At each stage of the game is defined for each agent a destantion which he goes in a predetermined path. The destantion of each agent is determined by weighting the fruit with the shortest path (given the directed weighted graph, using Dijkstra's algorithm from WDGraph_Algo class), with the fruit having the highest value. Once the agent gains speed, through fruit eating, the algorithm will always select only the shortest path, regardless of the value of the fruit.
+In addition, the algorithm will not let the agent go to the fruit that there is already another agent on the way to.
+
+the next step:
+Because the server allows each agent to select the next step at a time, the step is selected simply according to the route defined for that agent. In addition, if another agent has already eaten the fruit to which the agent is going, a new route will be chosen.
