@@ -30,8 +30,10 @@ At the beginning of the game an algorithm will check all the given fruits, and w
 
 >Executing functions: \
 ``
-static void placeAgents(int num_of_agents, game_service game);
-static void placeAgentsByDist(int num_of_agents, game_service game);
+static void placeAgents(int num_of_agents, game_service game)
+`` \
+``
+static void placeAgentsByDist(int num_of_agents, game_service game)
 ``
 2. *Creating a path:*
 At each stage of the game is defined for each agent a destantion which he goes in a predetermined path. The destantion of each agent is determined by weighting the fruit with the shortest path (given the directed weighted graph, using Dijkstra's algorithm from WDGraph_Algo class), with the fruit having the highest value. Once the agent gains speed, through fruit eating, the algorithm will always select only the shortest path, regardless of the value of the fruit.
