@@ -1,4 +1,4 @@
-# The Pokemons Game
+
 ## The purpose of the game
 In the Pokemon game the agents (Pokemon) must eat as much fruit as possible at the given time. The game board is a weighted and directed graph, and the agents can only move on the edges of the graph. When an agent passes through an edge in which there is fruit, he eats it, and the value of the fruit is added to the total score at that level. The speed of the agent is determined by the amount of fruit he ate - the more he ate the greater his speed.
 There are several possible scenarios game. In each scenario the parameters of the game change, such as the graph, the number of agents, the number of fruits at any given moment and more.
