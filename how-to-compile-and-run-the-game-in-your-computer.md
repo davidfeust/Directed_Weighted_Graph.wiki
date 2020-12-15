@@ -1,4 +1,4 @@
-## in this page we will guide you step by step how to run and compile our code (jar file)
+## in this page we will guide you step by step how to run and compile our code 
 ## download the file from our git hub 
 ![dounload](https://user-images.githubusercontent.com/73063199/102077412-eeff3180-3e11-11eb-849f-83f630fe88db.png)
 
