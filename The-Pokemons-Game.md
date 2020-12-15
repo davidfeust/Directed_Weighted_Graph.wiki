@@ -7,7 +7,7 @@ There are several possible scenarios game. In each scenario the parameters of th
 The conduct of the game is automatic. The game scenario and its data come from a server. In this project the client side is written. The client should take care of placing the Pokemon at the beginning of the game, and writing algorithms that will manage the movement of the agents at any given moment so that they can eat as much fruit as possible.
 
 ## Our project
-Our project is made up of several parts (everything in 'gameClient' package)::
+Our project is made up of several parts (everything in 'gameClient' package):
 - Game management - the main class that run the game:
     - Ex2
     - Runner
@@ -58,3 +58,12 @@ Because the server allows each agent to select the next step at a time, the next
 
 
 4. *Moves*:
+One of the goals of the game is to call the *move()* method in the server as little as possible. For this purpose, within the main loop of the game the Thread is asked to sleep for the time that the agent is progressing towards the next nearest destination set for him. Of course, if there are several agents, the Thread will sleep the minimum time required after weighing all the agents.
+For this purpose, a calculation is made of the speed and the way (in addition to the weight of the edge) in order to know how much time there is to sleep, until the next call to *move()*.
+>Executing functions: \
+``
+In Algo: synchronized static long toSleep(Agent a, int next_dest) 
+`` \
+``
+In Runner & Inner class Mover: public void run()
+`` 
