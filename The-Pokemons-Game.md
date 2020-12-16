@@ -7,7 +7,7 @@ There are several possible scenarios game. In each scenario the parameters of th
 The conduct of the game is automatic. The game scenario and its data come from a server. In this project the client side is written. The client should take care of placing the Pokemon at the beginning of the game, and writing algorithms that will manage the movement of the agents at any given moment so that they can eat as much fruit as possible.
 
 ## Our project
-Our project is made up of several parts (everything in 'gameClient' package):
+Our project is consists of several parts (everything in 'gameClient' package):
 - Game management - the main class that run the game:
     - Ex2
     - Runner
@@ -37,7 +37,7 @@ static void placeAgentsByDist(int num_of_agents, game_service game)
 `` 
 
 2. *Creating a path:*
-At each stage of the game is defined for each agent a destantion which he goes in a predetermined path. The destantion of each agent is determined by weighting the fruit with the shortest path (given the directed weighted graph, using Dijkstra's algorithm from WDGraph_Algo class), with the fruit having the highest value. Once the agent gains speed, through fruit eating, the algorithm will always select only the shortest path, regardless of the value of the fruit.
+At each stage of the game we define for each agent a destantion node which he goes in a predetermined path. The destantion of each agent is determined by weighting the fruit with the shortest path (given the directed weighted graph, using Dijkstra's algorithm from WDGraph_Algo class), with the fruit having the highest value. Once the agent gains speed, through fruit eating, the algorithm will always select only the shortest path, regardless of the value of the fruit.
 In addition, the algorithm will not let the agent go to the fruit that there is already another agent on the way to.
 >Executing functions: \
 ``
@@ -50,7 +50,7 @@ synchronized static void createPathByValDist(Agent a)
 synchronized static void createPathByDistance(Agent a)
 `` 
 3. *Choose next step:*
-Because the server allows each agent to select the next step at a time, the next step is selected simply according to the path defined for that agent. In addition, if another agent has already eaten the fruit to which the agent is going, a new path will be chosen.
+Because the server allows each agent to select one step ahead at the time, the next step is selected simply according to the path defined for that agent. In addition, if another agent has already eaten the fruit to which the agent is going, a new path will be created for that agent.
 >Executing functions: \
 ``
  static int nextMove(game_service game, Agent a)
